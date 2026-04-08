@@ -6,6 +6,7 @@ Machine Learning-based difficulty analysis for Vertical Scrolling Rhythm Games(V
 ## Projects
 
 - **[urc-spec](https://github.com/vsrg-lab/urc-spec)** - Universal Rhythm Chart format specification
+- **[urc-converter](https://github.com/vsrg-lab/urc-converter)** - A library and CLI tool that converts various VSRG chart formats into the URC format
 
 
 ## About
